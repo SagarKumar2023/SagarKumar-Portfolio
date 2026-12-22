@@ -1,0 +1,340 @@
+/* ==========================================================================
+   SAGAR KUMAR - DEVELOPER PORTFOLIO RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. LAPTOP & DESKTOP ADJUSTMENTS (1024px to 1200px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  .hero-grid {
+    gap: 40px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. TABLET BREAKPOINT (768px to 1023px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1023px) {
+  section {
+    padding: 70px 0;
+  }
+
+  .hero {
+    padding-top: calc(var(--nav-height) + 20px);
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .hero-subtitle-role {
+    justify-content: center;
+  }
+
+  .hero-bio {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta {
+    justify-content: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    margin-top: 20px;
+  }
+
+  .about-grid-redesign {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .about-pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .modal-container {
+    max-height: 95vh;
+  }
+
+  .modal-header-banner,
+  .modal-body {
+    padding: 24px;
+  }
+
+  .modal-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. MOBILE NAVIGATION DRAWER & SMARTPHONES (767px and below)
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  :root {
+    --nav-height: 70px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-greeting {
+    font-size: 0.85rem;
+  }
+
+  /* Mobile Navigation Adjustments: Show 3-line hamburger button on mobile app view */
+  .nav-links {
+    display: none;
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hamburger-btn {
+    display: flex !important;
+  }
+
+  .hide-mobile {
+    display: none !important;
+  }
+
+  /* Phone Mockup size adjustment for mobile screens */
+  .phone-mockup-wrapper {
+    width: 240px;
+    height: 490px;
+  }
+
+  .floating-tech-badge {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+  .badge-1 { left: -10px; }
+  .badge-2 { right: -10px; }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-tabs {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 0.82rem;
+  }
+
+  .stats-grid,
+  .about-stats-column {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .about-bio-card {
+    padding: 24px 20px;
+  }
+
+  .about-bio-heading {
+    font-size: 1.3rem;
+  }
+
+  .skills-grid,
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: 24px 20px;
+  }
+
+  .experience-timeline::before {
+    left: 10px;
+  }
+
+  .timeline-item {
+    padding-left: 36px;
+  }
+
+  .timeline-dot {
+    left: 1px;
+  }
+
+  .timeline-content {
+    padding: 20px 16px;
+  }
+
+  /* Contact Cards Mobile Optimization */
+  .contact-card-item {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .contact-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 1.15rem;
+  }
+
+  .contact-detail-val {
+    font-size: 0.9rem;
+  }
+
+  .contact-form {
+    padding: 24px 18px;
+  }
+
+  /* Modal Mobile Optimization */
+  .modal-overlay {
+    padding: 8px;
+  }
+
+  .modal-container {
+    width: 100%;
+    max-width: 100%;
+    max-height: 94vh;
+    border-radius: var(--radius-lg);
+  }
+
+  .modal-header-banner {
+    padding: 20px 48px 16px 16px;
+  }
+
+  .modal-close-btn {
+    top: 14px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+  }
+
+  .modal-title {
+    font-size: 1.4rem;
+  }
+
+  .modal-subtitle {
+    font-size: 0.88rem;
+  }
+
+  .modal-body {
+    padding: 16px 16px 20px;
+  }
+
+  .modal-actions-bar {
+    gap: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+  }
+
+  .modal-info-text {
+    font-size: 0.78rem;
+  }
+
+  .skill-pill, .tech-tag {
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    white-space: normal;
+  }
+
+  .carousel-slide-item {
+    width: auto;
+    max-width: 88vw;
+    min-width: 140px;
+  }
+
+  .phone-frame-screen {
+    height: 290px;
+    max-width: 82vw;
+  }
+
+  .carousel-nav-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .carousel-prev { left: -6px; }
+  .carousel-next { right: -6px; }
+
+  .lightbox-nav-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox-prev { left: 10px; }
+  .lightbox-next { right: 10px; }
+  .lightbox-close { top: 10px; right: 10px; }
+}
+
+/* --------------------------------------------------------------------------
+   4. EXTRA SMALL DEVICES (420px and below)
+   -------------------------------------------------------------------------- */
+@media (max-width: 420px) {
+  .hero-title {
+    font-size: 1.75rem;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  .contact-detail-val {
+    font-size: 0.82rem;
+  }
+
+  .contact-form {
+    padding: 18px 14px;
+  }
+
+  .modal-overlay {
+    padding: 4px;
+  }
+
+  .modal-header-banner {
+    padding: 16px 40px 12px 12px;
+  }
+
+  .modal-body {
+    padding: 12px 12px 16px;
+  }
+
+  .modal-title {
+    font-size: 1.2rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
